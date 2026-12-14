@@ -169,8 +169,8 @@ async def crawl_concurrently(
 
 async def main() -> None:
     pages = await crawl_concurrently(
-        seed_urls=["https://docs.python.org/3/library/asyncio.html"],
-        allowed_domains={"docs.python.org"},
+        seed_urls=["https://deal.ig.com/web-platform"],
+        allowed_domains={"deal.ig.com"},
         max_concurrency=6,
         per_domain_delay=1.0,
         max_pages=10,
